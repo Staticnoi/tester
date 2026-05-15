@@ -9,7 +9,7 @@ import runtimeErrorOverlay from "@replit/vite-plugin-runtime-error-modal";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const port = Number(process.env.PORT) || 3000;
 
-const basePath = process.env.BASE_PATH || "/";
+const basePath = process.env.BASE_PATH || "/tester/";
 
 export default defineConfig({
   base: basePath,
